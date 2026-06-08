@@ -1,0 +1,21 @@
+@font-face {
+    font-family: DLP-Vazir;
+    src: url('../Fonts/Vazir/Vazir.eot');
+    src: url('../Fonts/Vazir/Vazir.eot?#iefix') format('embedded-opentype'),
+        url('../Fonts/Vazir/Vazir.woff2') format('woff2'),
+        url('../Fonts/Vazir/Vazir.woff') format('woff'),
+        url('../Fonts/Vazir/Vazir.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: DLP-BYekan;
+    src: url('../Fonts/B-Yekan/BYekan.eot');
+    src: url('../Fonts/B-Yekan/BYekan.eot?#iefix') format('embedded-opentype'),
+        url('../Fonts/B-Yekan/BYekan.woff2') format('woff2'),
+        url('../Fonts/B-Yekan/BYekan.woff') format('woff'),
+        url('../Fonts/B-Yekan/BYekan.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>DLP Grid Framework Test</title>
+  <link rel="stylesheet" href="css/main.css"> <!-- درونش core-grid و fonts.css import شده -->
+  <style>
+    body {
+      font-family: 'DLP-Vazir', sans-serif;
+      background: #f8f9fa;
+      padding: 24px;
+    }
+    .box {
+      background: #007bff;
+      color: #fff;
+      text-align: center;
+      border-radius: 8px;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h2 class="mb-3">🧩 تست کامل Grid Framework DLP</h2>
+
+<!-- خط اول: تست ستون‌ها -->
+<div class="Line Line-gap-3 Line-justify-center Line-align-center">
+  <div class="Pillar-3 box">Pillar-3</div>
+  <div class="Pillar-3 box">Pillar-3</div>
+  <div class="Pillar-3 box">Pillar-3</div>
+</div>
+
+<!-- خط دوم: offset و order -->
+<div class="Line Line-gap-2 mt-4">
+  <div class="Pillar-3 Pillar-order-2 box">ستون 1 (order-2)</div>
+  <div class="Pillar-3 Pillar-order-1 box">ستون 2 (order-1)</div>
+  <div class="Pillar-3 Pillar-offset-1 box">ستون 3 (offset-1)</div>
+</div>
+
+<!-- خط سوم: تراز عمودی -->
+<div class="Line Line-align-center mt-4" style="height:150px; background:#e9ecef;">
+  <div class="Pillar-4 box" style="height:80px;">Align Center</div>
+  <div class="Pillar-4 box" style="height:120px;">Align Center</div>
+</div>
+
+<!-- خط چهارم: پنهان‌سازی -->
+<div class="Line mt-4">
+  <div class="Pillar-6 box Pillar-sm-hidden">پنهان در SM و بالاتر</div>
+  <div class="Pillar-6 box">نمایش در همه</div>
+</div>
+
+<!-- خط پنجم: فاصله‌ها -->
+<div class="Line Line-gap-4 mt-4">
+  <div class="Pillar-4 box p-3">Padding</div>
+  <div class="Pillar-4 box m-3">Margin</div>
+</div>
+
+</body>
+</html>

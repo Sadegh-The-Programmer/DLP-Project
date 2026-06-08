@@ -1,0 +1,38 @@
+/* =========================================================
+   === 1. Root Variables ===================================
+   ---------------------------------------------------------
+   All core design tokens are defined here, including
+   colors, spacing, typography, and responsive breakpoints.
+   ========================================================= */
+:root {
+  /* === Color Palette ==================================== */
+  --dlp-color-primary: #005f9e;
+  --dlp-color-secondary: #e3e3e3;
+  --dlp-color-dark: #1e1e1e;
+  --dlp-color-light: #f9f9f9;
+  --dlp-color-accent: #f59e0b;
+
+  /* === Typography ======================================= */
+  --dlp-font-base: 'Segoe UI', Tahoma, sans-serif;
+  --dlp-font-size: 16px;
+  --dlp-font-lineheight: 1.5;
+  --dlp-font-weight-normal: 400;
+  --dlp-font-weight-bold: 600;
+
+  /* === Spacing (Base Scale 8) =========================== */
+  --dlp-space-xxs: 2px;
+  --dlp-space-xs: 4px;
+  --dlp-space-sm: 8px;
+  --dlp-space-md: 16px;
+  --dlp-space-lg: 24px;
+  --dlp-space-xl: 48px;
+
+  /* === Grid ============================================= */
+  --dlp-grid-columns: 12;
+  --dlp-gutter: 16px;
+
+  /* === Animation Speeds ================================= */
+  --dlp-speed-fast: 150ms;
+  --dlp-speed-normal: 300ms;
+  --dlp-speed-slow: 600ms;
+}

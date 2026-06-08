@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DLP Grid Example – Layout Sample</title>
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    /* فقط برای نمایش بهتر در مثال */
+ 
+    header, footer {
+      background: #004085;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    nav {
+      background: #cce5ff;
+      padding: 15px;
+      border-radius: 6px;
+      height: 100%;
+    }
+
+    main {
+      background: #fff;
+      padding: 20px;
+      border-radius: 6px;
+      min-height: 300px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px;
+    }
+
+    .box {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- هدر -->
+    <header class="mb-3">
+      <h1>DLP Framework Layout Demo</h1>
+    </header>
+
+    <!-- بخش اصلی (ناوبری + محتوا) -->
+    <div class="Line mb-3">
+      <!-- ناوبری سمت راست -->
+      <aside class="Pillar-3 Pillar-xs-12 box">
+        <nav>
+          <h3>منو</h3>
+          <ul style="list-style:none; padding:0;">
+            <li><a href="#" style="color:#004085; text-decoration:none;">صفحه اصلی</a></li>
+            <li><a href="#" style="color:#004085; text-decoration:none;">درباره ما</a></li>
+            <li><a href="#" style="color:#004085; text-decoration:none;">تماس با ما</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- محتوای اصلی -->
+      <section class="Pillar-9 Pillar-xs-12 box">
+        <main>
+          <h2>محتوای اصلی</h2>
+          <p>
+            این بخش شامل محتوای اصلی صفحه است. در صفحه‌نمایش‌های کوچک‌تر (موبایل)، منوی کناری پایین می‌آید تا چینش بهتر و خواناتر شود.
+          </p>
+          <p>
+            این چیدمان کاملاً واکنش‌گرا و مبتنی بر سیستم Grid اختصاصی <strong>DLP Framework</strong> است.
+          </p>
+        </main>
+      </section>
+    </div>
+
+    <!-- فوتر -->
+    <footer>
+      <p>کلیه حقوق برای DLP Framework 2025 محفوظ است.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

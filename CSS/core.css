@@ -1,0 +1,209 @@
+/* =========================================================
+   DLP Framework 2025 - Core Stylesheet
+   Version: 1.0.0.0
+   Author: [Sadeq Khan]
+   Email : [SadeghkhanBand@gmail.com]
+   Site : [Sadeq-khan.ir]
+   Date: [2025-10-07]
+   ---------------------------------------------------------
+   Description:
+   This file defines the global variables, resets, and base
+   styles for the DLP 2025 Grid Framework. It sets the
+   foundation for responsive design, consistent spacing, 
+   and cross-browser compatibility.
+/* =========================================================
+   === 1. CSS Reset & Base Setup ===========================
+   ---------------------------------------------------------
+   Ensures consistent rendering across browsers by resetting
+   margins, paddings, and base display rules.
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--dlp-font-base);
+  font-size: var(--dlp-font-size);
+  line-height: var(--dlp-font-lineheight);
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  /* For mobile Safari */
+}
+
+body {
+  font-family: 'DLP-Vazir', 'Segoe UI', Tahoma, sans-serif;
+  font-size: clamp(14px, 1.1vw, 16px);
+  /* Adaptive font size */
+  line-height: 1.6;
+  font-weight: var(--dlp-font-weight-normal);
+  color: var(--dlp-color-dark);
+}
+
+/* =========================================================
+   === 2. General Elements ================================
+   ---------------------------------------------------------
+   Setting basic typography and HTML element defaults.
+   ========================================================= */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  font-weight: var(--dlp-font-weight-bold);
+  color: var(--dlp-color-dark);
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: clamp(24px, 3vw, 40px);
+}
+
+h2 {
+  font-size: clamp(22px, 2.6vw, 34px);
+}
+
+h3 {
+  font-size: clamp(20px, 2.2vw, 28px);
+}
+
+h4 {
+  font-size: clamp(18px, 1.8vw, 24px);
+}
+
+h5 {
+  font-size: clamp(16px, 1.6vw, 20px);
+}
+
+h6 {
+  font-size: clamp(15px, 1.4vw, 18px);
+}
+
+p,
+span,
+li,
+input,
+button {
+  font-size: clamp(14px, 1vw, 16px);
+  line-height: 1.6;
+}
+
+p {
+  margin: var(--dlp-space-md) 0;
+  color: var(--dlp-color-dark);
+}
+
+a {
+  color: var(--dlp-color-primary);
+  text-decoration: none;
+  transition: color var(--dlp-speed-normal) ease;
+}
+
+a:hover {
+  color: var(--dlp-color-accent);
+}
+
+/* =========================================================
+   === 3. Utility Classes =================================
+   ---------------------------------------------------------
+   General-purpose utility classes for quick use.
+   ========================================================= */
+
+/* === Visibility ========================================= */
+.hidden {
+  display: none !important;
+}
+
+.visible {
+  display: block !important;
+}
+
+/* === Text Alignment ===================================== */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+small,
+.text-small {
+  font-size: clamp(12px, 0.9vw, 13px);
+  opacity: 0.85;
+}
+
+
+/* === Margin & Padding Utils ============================= */
+.m-0 {
+  margin: 0 !important;
+}
+
+.p-0 {
+  padding: 0 !important;
+}
+
+.mt-md {
+  margin-top: var(--dlp-space-md) !important;
+}
+
+.pt-md {
+  padding-top: var(--dlp-space-md) !important;
+}
+/* === Responsive Adjustments with Breakpoints ============= */
+/* Optional fine-tuning for very small and very large screens */
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1024px) {
+    body {
+        font-size: 17px;
+    }
+}
+
+@media (min-width: 1280px) {
+    body {
+        font-size: 18px;
+    }
+}
+
+/* =========================================================
+   === 4. RTL Compatibility (Base) ========================
+   ---------------------------------------------------------
+   Initial logical properties to support bidirectional
+   layouts without separate CSS files.
+   ========================================================= */
+
+
+
+html[dir="rtl"] body {
+  font-family: 'DLP-BYekan', 'DLP-Vazir', Tahoma, sans-serif;
+  direction: rtl;
+}
+
+/* =========================================================
+   === End of core.css =====================================
+   ========================================================= */

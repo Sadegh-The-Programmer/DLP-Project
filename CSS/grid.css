@@ -1,0 +1,1354 @@
+/* ==========================================================
+   DLP Framework 2025 - Core Grid System
+   Author: [Your Name]
+   Version: 1.0.0.0
+   Description: 12-column responsive FlexBox grid system
+   ========================================================== */
+
+/* 
+========================================
+Base Structure
+========================================
+*/
+
+/* 🔹 Line = Row equivalent */
+.Line {
+  display: flex;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+/* 🔹 Pillar = Column equivalent */
+[class^="Pillar"] {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+}
+
+/* 
+========================================
+Default 12-column structure (No breakpoint)
+========================================
+*/
+
+.Pillar-1 {
+  flex-basis: 8.3333%;
+}
+
+.Pillar-2 {
+  flex-basis: 16.6667%;
+}
+
+.Pillar-3 {
+  flex-basis: 25%;
+}
+
+.Pillar-4 {
+  flex-basis: 33.3333%;
+}
+
+.Pillar-5 {
+  flex-basis: 41.6667%;
+}
+
+.Pillar-6 {
+  flex-basis: 50%;
+}
+
+.Pillar-7 {
+  flex-basis: 58.3333%;
+}
+
+.Pillar-8 {
+  flex-basis: 66.6667%;
+}
+
+.Pillar-9 {
+  flex-basis: 75%;
+}
+
+.Pillar-10 {
+  flex-basis: 83.3333%;
+}
+
+.Pillar-11 {
+  flex-basis: 91.6667%;
+}
+
+.Pillar-12 {
+  flex-basis: 100%;
+}
+
+/* ==========================================================
+   Responsive Breakpoints
+   ========================================================== */
+
+/* 
+-----------------------------------------
+XXS - Extra Extra Small (≥360px)
+-----------------------------------------
+*/
+@media (max-width: 360px) {
+  [class*="Pillar-xxs-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-xxs-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-xxs-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-xxs-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-xxs-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-xxs-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-xxs-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-xxs-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-xxs-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-xxs-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-xxs-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-xxs-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+XS - Extra Small (≥480px)
+-----------------------------------------
+*/
+@media (max-width: 480px) {
+  [class*="Pillar-xs-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-xs-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-xs-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-xs-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-xs-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-xs-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-xs-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-xs-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-xs-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-xs-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-xs-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-xs-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+SM - Small (≥768px)
+-----------------------------------------
+*/
+@media (max-width: 768px) {
+  [class*="Pillar-sm-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-sm-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-sm-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-sm-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-sm-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-sm-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-sm-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-sm-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-sm-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-sm-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-sm-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-sm-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+MD - Medium (≥992px)
+-----------------------------------------
+*/
+@media (max-width: 992px) {
+  [class*="Pillar-md-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-md-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-md-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-md-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-md-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-md-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-md-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-md-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-md-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-md-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-md-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-md-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+LG - Large (≥1200px)
+-----------------------------------------
+*/
+@media (max-width: 1200px) {
+  [class*="Pillar-lg-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-lg-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-lg-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-lg-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-lg-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-lg-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-lg-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-lg-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-lg-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-lg-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-lg-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-lg-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+XLG - Extra Large (≥1400px)
+-----------------------------------------
+*/
+@media (max-width: 1400px) {
+  [class*="Pillar-xlg-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-xlg-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-xlg-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-xlg-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-xlg-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-xlg-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-xlg-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-xlg-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-xlg-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-xlg-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-xlg-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-xlg-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* 
+-----------------------------------------
+XXLG - Extra Extra Large (≥1600px)
+-----------------------------------------
+*/
+@media (max-width: 1600px) {
+  [class*="Pillar-xxlg-1"] {
+    flex-basis: 8.3333%;
+  }
+
+  [class*="Pillar-xxlg-2"] {
+    flex-basis: 16.6667%;
+  }
+
+  [class*="Pillar-xxlg-3"] {
+    flex-basis: 25%;
+  }
+
+  [class*="Pillar-xxlg-4"] {
+    flex-basis: 33.3333%;
+  }
+
+  [class*="Pillar-xxlg-5"] {
+    flex-basis: 41.6667%;
+  }
+
+  [class*="Pillar-xxlg-6"] {
+    flex-basis: 50%;
+  }
+
+  [class*="Pillar-xxlg-7"] {
+    flex-basis: 58.3333%;
+  }
+
+  [class*="Pillar-xxlg-8"] {
+    flex-basis: 66.6667%;
+  }
+
+  [class*="Pillar-xxlg-9"] {
+    flex-basis: 75%;
+  }
+
+  [class*="Pillar-xxlg-10"] {
+    flex-basis: 83.3333%;
+  }
+
+  [class*="Pillar-xxlg-11"] {
+    flex-basis: 91.6667%;
+  }
+
+  [class*="Pillar-xxlg-12"] {
+    flex-basis: 100%;
+  }
+}
+
+/* ==========================================================
+   Description: Alignment, justification & visibility utilities
+   ========================================================== */
+/* 
+========================================
+1️⃣  ALIGNMENT UTILITIES
+   برای تراز کردن محتوای ستون‌ها و خطوط
+========================================
+*/
+
+/* 🔹 تراز افقی محتوای ستون‌ها در Line (Row) */
+.Line-justify-start {
+  justify-content: flex-start;
+}
+
+/* چپ‌چین */
+.Line-justify-center {
+  justify-content: center;
+}
+
+/* وسط‌چین افقی */
+.Line-justify-end {
+  justify-content: flex-end;
+}
+
+/* راست‌چین */
+.Line-justify-between {
+  justify-content: space-between;
+}
+
+/* فاصله بین ستون‌ها */
+.Line-justify-around {
+  justify-content: space-around;
+}
+
+/* فاصله مساوی اطراف */
+.Line-justify-evenly {
+  justify-content: space-evenly;
+}
+
+/* فاصله مساوی بین همه */
+
+/* 🔹 تراز عمودی ستون‌ها در Line (Row) */
+.Line-align-start {
+  align-items: flex-start;
+}
+
+/* بالا */
+.Line-align-center {
+  align-items: center;
+}
+
+/* وسط عمودی */
+.Line-align-end {
+  align-items: flex-end;
+}
+
+/* پایین */
+.Line-align-stretch {
+  align-items: stretch;
+}
+
+/* کشش خودکار ارتفاع */
+
+/* 🔹 تراز افقی یک ستون خاص */
+.Pillar-self-start {
+  align-self: flex-start;
+}
+
+.Pillar-self-center {
+  align-self: center;
+}
+
+.Pillar-self-end {
+  align-self: flex-end;
+}
+
+.Pillar-self-stretch {
+  align-self: stretch;
+}
+
+/* ==========================================================
+2️⃣  VISIBILITY UTILITIES
+   کلاس‌هایی برای پنهان یا نمایش ستون‌ها در سایزهای مختلف
+   (مانند Bootstrap: d-none d-sm-block ...)
+========================================================== */
+
+/* 🔹 حالت عمومی – پنهان و نمایش */
+.Pillar-hidden {
+  display: none !important;
+}
+
+.Pillar-show {
+  display: block !important;
+}
+
+/* 
+-----------------------------------------
+پنهان‌سازی بر اساس Breakpoint
+-----------------------------------------
+*/
+
+/* XXS (≥360px) */
+@media (max-width: 360px) {
+  .Pillar-xxs-hidden {
+    display: none !important;
+  }
+
+  .Pillar-xxs-show {
+    display: block !important;
+  }
+}
+
+/* XS (≥480px) */
+@media (max-width: 480px) {
+  .Pillar-xs-hidden {
+    display: none !important;
+  }
+
+  .Pillar-xs-show {
+    display: block !important;
+  }
+}
+
+/* SM (≥768px) */
+@media (max-width: 768px) {
+  .Pillar-sm-hidden {
+    display: none !important;
+  }
+
+  .Pillar-sm-show {
+    display: block !important;
+  }
+}
+
+/* MD (≥992px) */
+@media (max-width: 992px) {
+  .Pillar-md-hidden {
+    display: none !important;
+  }
+
+  .Pillar-md-show {
+    display: block !important;
+  }
+}
+
+/* LG (≥1200px) */
+@media (max-width: 1200px) {
+  .Pillar-lg-hidden {
+    display: none !important;
+  }
+
+  .Pillar-lg-show {
+    display: block !important;
+  }
+}
+
+/* XLG (≥1400px) */
+@media (max-width: 1400px) {
+  .Pillar-xlg-hidden {
+    display: none !important;
+  }
+
+  .Pillar-xlg-show {
+    display: block !important;
+  }
+}
+
+/* XXLG (≥1600px) */
+@media (max-width: 1600px) {
+  .Pillar-xxlg-hidden {
+    display: none !important;
+  }
+
+  .Pillar-xxlg-show {
+    display: block !important;
+  }
+}
+
+/* ✅ END OF ALIGNMENT & VISIBILITY */
+/* ==========================================================
+   DLP Framework 2025 - Grid Utilities (Offset / Order / Gap / Spacing)
+   ========================================================== */
+/* ======================================
+1️⃣ OFFSET CLASSES
+   ایجاد فاصله از سمت چپ برای ستون‌ها
+====================================== */
+
+[class*="Pillar-offset-"] {
+  margin-left: 0;
+}
+
+/* ستون بدون breakpoint */
+.Pillar-offset-1 {
+  margin-left: 10%;
+}
+
+.Pillar-offset-2 {
+  margin-left: 20%;
+}
+
+.Pillar-offset-3 {
+  margin-left: 30%;
+}
+
+.Pillar-offset-4 {
+  margin-left: 40%;
+}
+
+.Pillar-offset-5 {
+  margin-left: 50%;
+}
+
+.Pillar-offset-6 {
+  margin-left: 60%;
+}
+
+.Pillar-offset-7 {
+  margin-left: 70%;
+}
+
+.Pillar-offset-8 {
+  margin-left: 80%;
+}
+
+.Pillar-offset-9 {
+  margin-left: 90%;
+}
+
+/* نسخه برای breakpoint های مختلف */
+
+
+@media (max-width: 320px) {
+  .Pillar-xxs-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-xxs-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-xxs-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-xxs-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-xxs-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-xxs-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-xxs-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-xxs-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-xxs-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-xxs-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-xxs-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 480px) {
+  .Pillar-xs-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-xs-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-xs-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-xs-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-xs-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-xs-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-xs-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-xs-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-xs-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-xs-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-xs-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 768px) {
+  .Pillar-sm-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-sm-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-sm-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-sm-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-sm-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-sm-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-sm-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-sm-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-sm-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-sm-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-sm-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 992px) {
+  .Pillar-md-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-md-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-md-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-md-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-md-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-md-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-md-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-md-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-md-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-md-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-md-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .Pillar-lg-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-lg-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-lg-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-lg-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-lg-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-lg-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-lg-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-lg-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-lg-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-lg-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-lg-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 1440px) {
+  .Pillar-xlg-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-xlg-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-xlg-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-xlg-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-xlg-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-xlg-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-xlg-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-xlg-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-xlg-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-xlg-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-xlg-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+
+@media (max-width: 1920px) {
+  .Pillar-xxlg-offset-1 {
+    margin-left: 8.333%;
+  }
+
+  .Pillar-xxlg-offset-2 {
+    margin-left: 16.666%;
+  }
+
+  .Pillar-xxlg-offset-3 {
+    margin-left: 25%;
+  }
+
+  .Pillar-xxlg-offset-4 {
+    margin-left: 33.333%;
+  }
+
+  .Pillar-xxlg-offset-5 {
+    margin-left: 41.666%;
+  }
+
+  .Pillar-xxlg-offset-6 {
+    margin-left: 50%;
+  }
+
+  .Pillar-xxlg-offset-7 {
+    margin-left: 58.333%;
+  }
+
+  .Pillar-xxlg-offset-8 {
+    margin-left: 66.666%;
+  }
+
+  .Pillar-xxlg-offset-9 {
+    margin-left: 75%;
+  }
+
+  .Pillar-xxlg-offset-10 {
+    margin-left: 83.333%;
+  }
+
+  .Pillar-xxlg-offset-11 {
+    margin-left: 91.666%;
+  }
+}
+/* End */
+/* ======================================
+2️⃣ ORDER CLASSES
+   تغییر ترتیب نمایش ستون‌ها
+====================================== */
+
+[class*="Pillar-order-"] {
+  order: 0;
+}
+
+.Pillar-order-1 {
+  order: 1;
+}
+
+.Pillar-order-2 {
+  order: 2;
+}
+
+.Pillar-order-3 {
+  order: 3;
+}
+
+.Pillar-order-4 {
+  order: 4;
+}
+
+.Pillar-order-5 {
+  order: 5;
+}
+/* نسخه برای breakpoint های مختلف */
+@media (max-width: 320px) {
+  .Pillar-xxs-order-1 {
+    order: 1;
+  }
+
+  .Pillar-xxs-order-2 {
+    order: 2;
+  }
+
+  .Pillar-xxs-order-3 {
+    order: 3;
+  }
+
+  .Pillar-xxs-order-4 {
+    order: 4;
+  }
+
+  .Pillar-xxs-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 480px) {
+  .Pillar-xs-order-1 {
+    order: 1;
+  }
+
+  .Pillar-xs-order-2 {
+    order: 2;
+  }
+
+  .Pillar-xs-order-3 {
+    order: 3;
+  }
+
+  .Pillar-xs-order-4 {
+    order: 4;
+  }
+
+  .Pillar-xs-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 768px) {
+  .Pillar-sm-order-1 {
+    order: 1;
+  }
+
+  .Pillar-sm-order-2 {
+    order: 2;
+  }
+
+  .Pillar-sm-order-3 {
+    order: 3;
+  }
+
+  .Pillar-sm-order-4 {
+    order: 4;
+  }
+
+  .Pillar-sm-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 992px) {
+  .Pillar-md-order-1 {
+    order: 1;
+  }
+
+  .Pillar-md-order-2 {
+    order: 2;
+  }
+
+  .Pillar-md-order-3 {
+    order: 3;
+  }
+
+  .Pillar-md-order-4 {
+    order: 4;
+  }
+
+  .Pillar-md-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 1200px) {
+  .Pillar-lg-order-1 {
+    order: 1;
+  }
+
+  .Pillar-lg-order-2 {
+    order: 2;
+  }
+
+  .Pillar-lg-order-3 {
+    order: 3;
+  }
+
+  .Pillar-lg-order-4 {
+    order: 4;
+  }
+
+  .Pillar-lg-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 1440px) {
+  .Pillar-xlg-order-1 {
+    order: 1;
+  }
+
+  .Pillar-xlg-order-2 {
+    order: 2;
+  }
+
+  .Pillar-xlg-order-3 {
+    order: 3;
+  }
+
+  .Pillar-xlg-order-4 {
+    order: 4;
+  }
+
+  .Pillar-xlg-order-5 {
+    order: 5;
+  }
+}
+
+@media (max-width: 1920px) {
+  .Pillar-xxlg-order-1 {
+    order: 1;
+  }
+
+  .Pillar-xxlg-order-2 {
+    order: 2;
+  }
+
+  .Pillar-xxlg-order-3 {
+    order: 3;
+  }
+
+  .Pillar-xxlg-order-4 {
+    order: 4;
+  }
+
+  .Pillar-xxlg-order-5 {
+    order: 5;
+  }
+}
+
+/* End */
+/* ======================================
+3️⃣ GAP CLASSES
+   فاصله بین ستون‌ها
+====================================== */
+
+.Line-gap-0 {
+  gap: 0;
+}
+
+.Line-gap-1 {
+  gap: 4px;
+}
+
+.Line-gap-2 {
+  gap: 8px;
+}
+
+.Line-gap-3 {
+  gap: 16px;
+}
+
+.Line-gap-4 {
+  gap: 24px;
+}
+
+.Line-gap-5 {
+  gap: 32px;
+}
+
+/* ======================================
+4️⃣ SPACING UTILITIES (Margin / Padding)
+   مانند Bootstrap m-, p-, mt-, me-, ms-, mb-, ps-, pe-, pt-, pb-
+====================================== */
+
+:root {
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+}
+
+/* Margin */
+.m-0 {
+  margin: var(--space-0);
+}
+
+.m-1 {
+  margin: var(--space-1);
+}
+
+.m-2 {
+  margin: var(--space-2);
+}
+
+.m-3 {
+  margin: var(--space-3);
+}
+
+.m-4 {
+  margin: var(--space-4);
+}
+
+.m-5 {
+  margin: var(--space-5);
+}
+
+/* Margin Sides */
+.mt-1 {
+  margin-top: var(--space-1);
+}
+
+.me-1 {
+  margin-right: var(--space-1);
+}
+
+.mb-1 {
+  margin-bottom: var(--space-1);
+}
+
+.ms-1 {
+  margin-left: var(--space-1);
+}
+
+.mt-2 {
+  margin-top: var(--space-2);
+}
+
+.mb-2 {
+  margin-bottom: var(--space-2);
+}
+
+/* Padding */
+.p-0 {
+  padding: var(--space-0);
+}
+
+.p-1 {
+  padding: var(--space-1);
+}
+
+.p-2 {
+  padding: var(--space-2);
+}
+
+.p-3 {
+  padding: var(--space-3);
+}
+
+.p-4 {
+  padding: var(--space-4);
+}
+
+.p-5 {
+  padding: var(--space-5);
+}
+
+.pt-1 {
+  padding-top: var(--space-1);
+}
+
+.pe-1 {
+  padding-right: var(--space-1);
+}
+
+.pb-1 {
+  padding-bottom: var(--space-1);
+}
+
+.ps-1 {
+  padding-left: var(--space-1);
+}
+
+.pt-3 {
+  padding-top: var(--space-3);
+}
+
+.pb-3 {
+  padding-bottom: var(--space-3);
+}
+
+/* ======================================
+✅ END OF GRID UTILITIES
+====================================== */
+
+/* ✅ END OF GRID SYSTEM */
